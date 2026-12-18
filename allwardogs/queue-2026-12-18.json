@@ -1,0 +1,333 @@
+[
+ {
+  "date": "2026-12-18",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/15-league-dec19.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0RFY03YY8NMCHZVD0M"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/09-pick-team.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEARP"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/01-role-assault.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEARQ"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/20-pick-fob-zone.jpg",
+  "status": "Ready",
+  "theme": "Pick a side | Hold the FOB or push the zone?",
+  "caption": "1 to hold, 2 to push. What does your squad actually do?\n\n#wardogs #wardogsgame #fps"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/10-squad-tag-the-one.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEARR"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/25-know-molotov.jpg",
+  "status": "Ready",
+  "theme": "Know before you drop | Molotov",
+  "caption": "Season 3 change: get caught in molotov fire and you drop what you're holding.\n\n#wardogs #wardogstips #fps"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/02-role-medic.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEARS"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/22-squad-pilot-says.jpg",
+  "status": "Ready",
+  "theme": "Squad check | What your pilot says before it goes bad",
+  "caption": "What did your pilot say right before the crash?\n\n#wardogs #wardogsgame #fps"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/23-take-kit-steal.jpg",
+  "status": "Ready",
+  "theme": "Pick a side | Kit stealing is fair",
+  "caption": "Is it stealing if you were already down?\n\n#wardogs #wardogsgame #fps"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/16-league-how.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEAS4"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/12-know-dmr.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEART"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/24-spotlight-twitch.jpg",
+  "status": "Ready",
+  "theme": "Spotlight | Drop your channel",
+  "caption": "Twitch, Kick, YouTube. Drop it below and go follow somebody else's while you're here.\n\n#wardogs #wardogsclips #twitchstreamer"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/08-pick-fly-drive.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEARV"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/03-role-recon.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEARW"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/27-take-broke.jpg",
+  "status": "Ready",
+  "theme": "Squad check | How broke are you?",
+  "caption": "Most expensive kit you ever lost in under a minute. Go.\n\n#wardogs #wardogsgame #fps"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/21-squad-red-flags.jpg",
+  "status": "Ready",
+  "theme": "Squad check | Red flags in a teammate",
+  "caption": "How many of these are you guilty of?\n\n#wardogs #wardogsgame #fps"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/04-role-support.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEARY"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/26-know-sabatulo.jpg",
+  "status": "Ready",
+  "theme": "Know before you drop | Sabatulo",
+  "caption": "The first city map in WARDOGS. Love it or leaving the lobby?\n\n#wardogs #wardogsgame #fps"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/11-squad-last-words.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEARX"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/17-league-join.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEAS5"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/14-spotlight-open.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEARZ"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/28-pick-range.jpg",
+  "status": "Ready",
+  "theme": "Pick a side | Long range or in your face?",
+  "caption": "1 for range, 2 for up close. One gun all night.\n\n#wardogs #wardogsgame #fps"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/05-role-driver.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEAS0"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/18-league-spit.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEAS6"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/07-pick-revive-loot.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEAS1"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/19-league-bpg.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEAS7"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "GRAPHIC1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/06-role-pilot.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEAS2"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "GRAPHIC2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/13-know-limited.jpg",
+  "status": "Ready",
+  "record_id": "01MA3TDC0SWGM2XDQZ7VQGEAS3"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "CLIP1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/fight-club.mp4",
+  "theme": "Only in WARDOGS | Fight club",
+  "caption": "First rule of WARDOGS fight club: finish it before the zone moves. Who you got?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "CLIP2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/fake-revive.mp4",
+  "theme": "Instant karma | Fake revive",
+  "caption": "He warmed it up and everything. Dirty or smart?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "CLIP1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/kit-stealer.mp4",
+  "theme": "Instant karma | Kit stealer",
+  "caption": "The squad already reached a verdict. What's yours?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "CLIP2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/medic-grenade.mp4",
+  "theme": "Only in WARDOGS | Medic grenade",
+  "caption": "Grenade first, paddles second. Is this your medic?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "CLIP1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/nowhere-to-run.mp4",
+  "theme": "Instant karma | Nowhere to run",
+  "caption": "He picked the wrong house. Fair or foul?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "CLIP2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/revived-anyway.mp4",
+  "theme": "Crash outs | Revived anyway",
+  "caption": "Talked trash and still got picked up. Are you reviving him?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "CLIP1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/just-me.mp4",
+  "theme": "Crash outs | It's just me",
+  "caption": "\"No dude, it's just me.\" Are you believing that?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "CLIP2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/nade-delivery.mp4",
+  "theme": "Instant karma | Nade delivery",
+  "caption": "He said sorry about the armor. Rate it 1 to 10.\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "CLIP1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/do-not-res.mp4",
+  "theme": "Instant karma | Do not revive",
+  "caption": "Steal kits, stay on the ground. Would you pick him up?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "CLIP2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/breach.mp4",
+  "theme": "Only in WARDOGS | C4 breach",
+  "caption": "Who needs a key? Clean or lucky?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "CLIP1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/catching-strays.mp4",
+  "theme": "Crash outs | Catching strays",
+  "caption": "He was just trying to play the game. Who in your squad gets it the worst?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "advanced1_ttv",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "CLIP2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/got-played.mp4",
+  "theme": "Instant karma | Got played",
+  "caption": "Got played at his own game. Rate it 1 to 10.\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "CLIP1",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/take-it-back.mp4",
+  "theme": "Crash outs | Take it back",
+  "caption": "He wants his kit back. Kick him or let him cook?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "CLIP2",
+  "url": "https://raw.githubusercontent.com/advanced1gamer/bpg-social/main/allwardogs/2026-12/homie-up-here.mp4",
+  "theme": "Instant karma | Homie up here",
+  "caption": "He went up there for his homie. Would you go back for yours?\n\n🎥 @advanced1_ttv\n\n#wardogs #wardogsclips #fps",
+  "collaborators": "",
+  "status": "Ready"
+ }
+]
